@@ -1,0 +1,358 @@
+================================================================================
+STUDENT INTERVENTION RECOMMENDATIONS REPORT
+Generated: 2025-08-17 16:11:08
+================================================================================
+
+
+HIGH PRIORITY INTERVENTIONS
+---------------------------
+
+Student: Love Bello (ID: 7)
+Subject: English-Language
+Prediction: Failing (Confidence: 0.44497271046468706)
+Issues: Critical Attendance, Poor Performance, Poor Study Habits, Poor Continuous Assessment Performance
+
+Recommendations:
+  • URGENT: Attendance is critically low (59.2%). Immediate parent conference required. Consider attendance intervention plan.
+  • Performance below expectations (average: 50.4%) in English-Language. Targeted skill-building and additional support needed.
+  • Inconsistent study patterns detected (cramming index: 0.42). Study skills intervention and time management training recommended.
+  • Performance below expectations (average: 50.4%) in English-Language. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Love Bello (ID: 7)
+Subject: Social Studies
+Prediction: At-Risk (Confidence: 0.5688300292055674)
+Issues: Critical Attendance, Poor Performance, Severe Study Habit Issues, Poor Continuous Assessment Performance
+
+Recommendations:
+  • URGENT: Attendance is critically low (59.2%). Immediate parent conference required. Consider attendance intervention plan.
+  • Performance below expectations (average: 44.6%) in Social Studies. Targeted skill-building and additional support needed.
+  • Inconsistent study patterns detected (cramming index: 0.72). Study skills intervention and time management training recommended.
+  • Performance below expectations (average: 44.6%) in Social Studies. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Class discussions and group work are essential. Provide notes and arrange peer study sessions. Use multimedia resources, timelines, and current events connections. Encourage discussion and debate. Focus on understanding cause-and-effect relationships rather than memorizing dates and facts.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Love Bello (ID: 7)
+Subject: Home Economics
+Prediction: Failing (Confidence: 0.9967409459345951)
+Issues: Critical Attendance, Severe Performance Decline, Poor Continuous Assessment Performance, High Confidence Negative Prediction
+
+Recommendations:
+  • URGENT: Attendance is critically low (59.2%). Immediate parent conference required. Consider attendance intervention plan.
+  • Critical performance issue (average: 4.8%). Immediate academic intervention required. Consider diagnostic assessment.
+  • Performance below expectations (average: 4.8%) in Home Economics. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Love Bello (ID: 7)
+Subject: Business Studies
+Prediction: Failing (Confidence: 0.7867810670167534)
+Issues: Critical Attendance, Severe Performance Decline, Poor Study Habits, Poor Continuous Assessment Performance
+
+Recommendations:
+  • URGENT: Attendance is critically low (59.2%). Immediate parent conference required. Consider attendance intervention plan.
+  • Critical performance issue (average: 21.8%). Immediate academic intervention required. Consider diagnostic assessment.
+  • Inconsistent study patterns detected (cramming index: 0.45). Study skills intervention and time management training recommended.
+  • Performance below expectations (average: 21.8%) in Business Studies. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Love Bello (ID: 7)
+Subject: Civic Education
+Prediction: Failing (Confidence: 0.8393864300168296)
+Issues: Critical Attendance, Severe Performance Decline, Poor Continuous Assessment Performance
+
+Recommendations:
+  • URGENT: Attendance is critically low (59.2%). Immediate parent conference required. Consider attendance intervention plan.
+  • Critical performance issue (average: 34.4%). Immediate academic intervention required. Consider diagnostic assessment.
+  • Performance below expectations (average: 34.4%) in Civic Education. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Love Bello (ID: 7)
+Subject: French
+Prediction: At-Risk (Confidence: 0.8368555561146163)
+Issues: Critical Attendance, Poor Performance, Poor Study Habits, Poor Continuous Assessment Performance
+
+Recommendations:
+  • URGENT: Attendance is critically low (59.2%). Immediate parent conference required. Consider attendance intervention plan.
+  • Performance below expectations (average: 42.2%) in French. Targeted skill-building and additional support needed.
+  • Inconsistent study patterns detected (cramming index: 0.34). Study skills intervention and time management training recommended.
+  • Performance below expectations (average: 42.2%) in French. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Love Bello (ID: 7)
+Subject: Basic Technology
+Prediction: Failing (Confidence: 0.8970458942808271)
+Issues: Critical Attendance, Severe Performance Decline, Poor Continuous Assessment Performance
+
+Recommendations:
+  • URGENT: Attendance is critically low (59.2%). Immediate parent conference required. Consider attendance intervention plan.
+  • Critical performance issue (average: 32.2%). Immediate academic intervention required. Consider diagnostic assessment.
+  • Performance below expectations (average: 32.2%) in Basic Technology. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Love Bello (ID: 7)
+Subject: Music
+Prediction: At-Risk (Confidence: 0.776653764768287)
+Issues: Critical Attendance, Poor Performance, Severe Study Habit Issues, Poor Continuous Assessment Performance
+
+Recommendations:
+  • URGENT: Attendance is critically low (59.2%). Immediate parent conference required. Consider attendance intervention plan.
+  • Performance below expectations (average: 43.0%) in Music. Targeted skill-building and additional support needed.
+  • Inconsistent study patterns detected (cramming index: 0.51). Study skills intervention and time management training recommended.
+  • Performance below expectations (average: 43.0%) in Music. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Love Bello (ID: 7)
+Subject: ICT
+Prediction: Failing (Confidence: 0.7249129455215114)
+Issues: Critical Attendance, Severe Performance Decline, Severe Study Habit Issues, Poor Continuous Assessment Performance
+
+Recommendations:
+  • URGENT: Attendance is critically low (59.2%). Immediate parent conference required. Consider attendance intervention plan.
+  • Critical performance issue (average: 23.8%). Immediate academic intervention required. Consider diagnostic assessment.
+  • Inconsistent study patterns detected (cramming index: 0.67). Study skills intervention and time management training recommended.
+  • Performance below expectations (average: 23.8%) in ICT. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Love Bello (ID: 7)
+Subject: Basic Science
+Prediction: Failing (Confidence: 0.7891523140504706)
+Issues: Critical Attendance, Severe Performance Decline, Poor Study Habits, Poor Continuous Assessment Performance
+
+Recommendations:
+  • URGENT: Attendance is critically low (59.2%). Immediate parent conference required. Consider attendance intervention plan.
+  • Critical performance issue (average: 32.2%). Immediate academic intervention required. Consider diagnostic assessment.
+  • Inconsistent study patterns detected (cramming index: 0.46). Study skills intervention and time management training recommended.
+  • Performance below expectations (average: 32.2%) in Basic Science. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Love Bello (ID: 7)
+Subject: Nigerian Language
+Prediction: Failing (Confidence: 0.6368545970544132)
+Issues: Critical Attendance, Severe Performance Decline, Poor Continuous Assessment Performance
+
+Recommendations:
+  • URGENT: Attendance is critically low (59.2%). Immediate parent conference required. Consider attendance intervention plan.
+  • Critical performance issue (average: 20.6%). Immediate academic intervention required. Consider diagnostic assessment.
+  • Performance below expectations (average: 20.6%) in Nigerian Language. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Love Bello (ID: 7)
+Subject: Physical Education
+Prediction: Failing (Confidence: 0.8393461651430162)
+Issues: Critical Attendance, Severe Performance Decline, Poor Continuous Assessment Performance
+
+Recommendations:
+  • URGENT: Attendance is critically low (59.2%). Immediate parent conference required. Consider attendance intervention plan.
+  • Critical performance issue (average: 32.8%). Immediate academic intervention required. Consider diagnostic assessment.
+  • Performance below expectations (average: 32.8%) in Physical Education. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Love Bello (ID: 7)
+Subject: Christian Religious Studies
+Prediction: At-Risk (Confidence: 0.7218089436190973)
+Issues: Critical Attendance, Poor Performance, Severe Study Habit Issues, Poor Continuous Assessment Performance
+
+Recommendations:
+  • URGENT: Attendance is critically low (59.2%). Immediate parent conference required. Consider attendance intervention plan.
+  • Performance below expectations (average: 40.2%) in Christian Religious Studies. Targeted skill-building and additional support needed.
+  • Inconsistent study patterns detected (cramming index: 1.00). Study skills intervention and time management training recommended.
+  • Performance below expectations (average: 40.2%) in Christian Religious Studies. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Love Bello (ID: 7)
+Subject: Creative and Cultural Arts
+Prediction: Failing (Confidence: 0.8937478748259308)
+Issues: Critical Attendance, Severe Performance Decline, Poor Study Habits, Poor Continuous Assessment Performance
+
+Recommendations:
+  • URGENT: Attendance is critically low (59.2%). Immediate parent conference required. Consider attendance intervention plan.
+  • Critical performance issue (average: 18.2%). Immediate academic intervention required. Consider diagnostic assessment.
+  • Inconsistent study patterns detected (cramming index: 0.35). Study skills intervention and time management training recommended.
+  • Performance below expectations (average: 18.2%) in Creative and Cultural Arts. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Love Bello (ID: 7)
+Subject: Agricultural Science
+Prediction: Failing (Confidence: 0.9232437403235552)
+Issues: Critical Attendance, Severe Performance Decline, Poor Study Habits, Poor Continuous Assessment Performance, High Confidence Negative Prediction
+
+Recommendations:
+  • URGENT: Attendance is critically low (59.2%). Immediate parent conference required. Consider attendance intervention plan.
+  • Critical performance issue (average: 33.0%). Immediate academic intervention required. Consider diagnostic assessment.
+  • Inconsistent study patterns detected (cramming index: 0.50). Study skills intervention and time management training recommended.
+  • Performance below expectations (average: 33.0%) in Agricultural Science. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Love Bello (ID: 7)
+Subject: History
+Prediction: Failing (Confidence: 0.7614728580039442)
+Issues: Critical Attendance, Severe Performance Decline, Severe Study Habit Issues, Poor Continuous Assessment Performance
+
+Recommendations:
+  • URGENT: Attendance is critically low (59.2%). Immediate parent conference required. Consider attendance intervention plan.
+  • Critical performance issue (average: 26.2%). Immediate academic intervention required. Consider diagnostic assessment.
+  • Inconsistent study patterns detected (cramming index: 0.57). Study skills intervention and time management training recommended.
+  • Performance below expectations (average: 26.2%) in History. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Class discussions and group work are essential. Provide notes and arrange peer study sessions. Use multimedia resources, timelines, and current events connections. Encourage discussion and debate. Focus on understanding cause-and-effect relationships rather than memorizing dates and facts.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+
+LOW PRIORITY / ENRICHMENT
+-------------------------
+
+Student: Love Bello (ID: 7)
+Subject: Mathematics
+Prediction: Safe (Confidence: N/A)
+Issues: None - Performing Well
+
+Recommendations:
+  • Student is performing well in Mathematics. Encourage continued effort and consider leadership opportunities.
+
+Subject-Specific Advice: Continue current study strategies and consider helping struggling peers.
+
+Timeline:
+  • Review Date: 2025-09-14
+
+------------------------------------------------------------

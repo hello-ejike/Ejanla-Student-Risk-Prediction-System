@@ -1,0 +1,1208 @@
+================================================================================
+STUDENT INTERVENTION RECOMMENDATIONS REPORT
+Generated: 2025-08-17 19:12:32
+================================================================================
+
+
+HIGH PRIORITY INTERVENTIONS
+---------------------------
+
+Student: Ifeanyi Ogundipe (ID: 2)
+Subject: Mathematics
+Prediction: At-Risk (Confidence: 0.5805315095877881)
+Issues: Poor Performance, Poor Study Habits, Poor Continuous Assessment Performance
+
+Recommendations:
+  • Performance below expectations (average: 42.0%) in Mathematics. Targeted skill-building and additional support needed.
+  • Inconsistent study patterns detected (cramming index: 0.38). Study skills intervention and time management training recommended.
+  • Performance below expectations (average: 42.0%) in Mathematics. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Focus on fundamental concepts using visual aids and step-by-step problem solving. Consider using math manipulatives and graphical representations. Establish daily problem-solving practice (15-20 minutes) rather than intensive study sessions. Use spaced repetition for formulas.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Ifeanyi Ogundipe (ID: 2)
+Subject: Mathematics
+Prediction: At-Risk (Confidence: 0.594176116057083)
+Issues: Critical Attendance, Poor Performance, Poor Study Habits, Poor Continuous Assessment Performance
+
+Recommendations:
+  • URGENT: Attendance is critically low (69.6%). Immediate parent conference required. Consider attendance intervention plan.
+  • Performance below expectations (average: 42.0%) in Mathematics. Targeted skill-building and additional support needed.
+  • Inconsistent study patterns detected (cramming index: 0.38). Study skills intervention and time management training recommended.
+  • Performance below expectations (average: 42.0%) in Mathematics. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Math builds on previous concepts - missing classes creates knowledge gaps. Arrange catch-up sessions for missed topics. Focus on fundamental concepts using visual aids and step-by-step problem solving. Consider using math manipulatives and graphical representations. Establish daily problem-solving practice (15-20 minutes) rather than intensive study sessions. Use spaced repetition for formulas.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Ifeanyi Ogundipe (ID: 2)
+Subject: Mathematics
+Prediction: At-Risk (Confidence: 0.5726953544018976)
+Issues: Poor Performance, Poor Study Habits, Poor Continuous Assessment Performance
+
+Recommendations:
+  • Performance below expectations (average: 42.0%) in Mathematics. Targeted skill-building and additional support needed.
+  • Inconsistent study patterns detected (cramming index: 0.38). Study skills intervention and time management training recommended.
+  • Performance below expectations (average: 42.0%) in Mathematics. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Focus on fundamental concepts using visual aids and step-by-step problem solving. Consider using math manipulatives and graphical representations. Establish daily problem-solving practice (15-20 minutes) rather than intensive study sessions. Use spaced repetition for formulas.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Ifeanyi Ogundipe (ID: 2)
+Subject: Mathematics
+Prediction: At-Risk (Confidence: 0.5673562902653465)
+Issues: Poor Performance, Poor Study Habits, Poor Continuous Assessment Performance
+
+Recommendations:
+  • Performance below expectations (average: 42.0%) in Mathematics. Targeted skill-building and additional support needed.
+  • Inconsistent study patterns detected (cramming index: 0.38). Study skills intervention and time management training recommended.
+  • Performance below expectations (average: 42.0%) in Mathematics. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Focus on fundamental concepts using visual aids and step-by-step problem solving. Consider using math manipulatives and graphical representations. Establish daily problem-solving practice (15-20 minutes) rather than intensive study sessions. Use spaced repetition for formulas.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Ifeanyi Ogundipe (ID: 2)
+Subject: Mathematics
+Prediction: At-Risk (Confidence: 0.5653539782409862)
+Issues: Moderate Attendance Concern, Poor Performance, Poor Study Habits, Poor Continuous Assessment Performance
+
+Recommendations:
+  • Attendance concern (86.3%) in Mathematics. Monitor daily attendance and identify barriers to regular attendance.
+  • Performance below expectations (average: 42.0%) in Mathematics. Targeted skill-building and additional support needed.
+  • Inconsistent study patterns detected (cramming index: 0.38). Study skills intervention and time management training recommended.
+  • Performance below expectations (average: 42.0%) in Mathematics. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Math builds on previous concepts - missing classes creates knowledge gaps. Arrange catch-up sessions for missed topics. Focus on fundamental concepts using visual aids and step-by-step problem solving. Consider using math manipulatives and graphical representations. Establish daily problem-solving practice (15-20 minutes) rather than intensive study sessions. Use spaced repetition for formulas.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Ifeanyi Ogundipe (ID: 2)
+Subject: Mathematics
+Prediction: At-Risk (Confidence: 0.5719421828430004)
+Issues: Poor Performance, Poor Study Habits, Poor Continuous Assessment Performance
+
+Recommendations:
+  • Performance below expectations (average: 42.0%) in Mathematics. Targeted skill-building and additional support needed.
+  • Inconsistent study patterns detected (cramming index: 0.38). Study skills intervention and time management training recommended.
+  • Performance below expectations (average: 42.0%) in Mathematics. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Focus on fundamental concepts using visual aids and step-by-step problem solving. Consider using math manipulatives and graphical representations. Establish daily problem-solving practice (15-20 minutes) rather than intensive study sessions. Use spaced repetition for formulas.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Ifeanyi Ogundipe (ID: 2)
+Subject: English-Language
+Prediction: Failing (Confidence: 0.6778818983610797)
+Issues: Severe Performance Decline, Poor Study Habits, Poor Continuous Assessment Performance
+
+Recommendations:
+  • Critical performance issue (average: 39.6%). Immediate academic intervention required. Consider diagnostic assessment.
+  • Inconsistent study patterns detected (cramming index: 0.50). Study skills intervention and time management training recommended.
+  • Performance below expectations (average: 39.6%) in English-Language. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Ifeanyi Ogundipe (ID: 2)
+Subject: English-Language
+Prediction: Failing (Confidence: 0.7193163190442543)
+Issues: Critical Attendance, Severe Performance Decline, Poor Study Habits, Poor Continuous Assessment Performance
+
+Recommendations:
+  • URGENT: Attendance is critically low (69.6%). Immediate parent conference required. Consider attendance intervention plan.
+  • Critical performance issue (average: 39.6%). Immediate academic intervention required. Consider diagnostic assessment.
+  • Inconsistent study patterns detected (cramming index: 0.50). Study skills intervention and time management training recommended.
+  • Performance below expectations (average: 39.6%) in English-Language. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Ifeanyi Ogundipe (ID: 2)
+Subject: English-Language
+Prediction: Failing (Confidence: 0.6910089785987181)
+Issues: Severe Performance Decline, Poor Study Habits, Poor Continuous Assessment Performance
+
+Recommendations:
+  • Critical performance issue (average: 39.6%). Immediate academic intervention required. Consider diagnostic assessment.
+  • Inconsistent study patterns detected (cramming index: 0.50). Study skills intervention and time management training recommended.
+  • Performance below expectations (average: 39.6%) in English-Language. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Ifeanyi Ogundipe (ID: 2)
+Subject: English-Language
+Prediction: Failing (Confidence: 0.6941291424374242)
+Issues: Severe Performance Decline, Poor Study Habits, Poor Continuous Assessment Performance
+
+Recommendations:
+  • Critical performance issue (average: 39.6%). Immediate academic intervention required. Consider diagnostic assessment.
+  • Inconsistent study patterns detected (cramming index: 0.50). Study skills intervention and time management training recommended.
+  • Performance below expectations (average: 39.6%) in English-Language. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Ifeanyi Ogundipe (ID: 2)
+Subject: English-Language
+Prediction: Failing (Confidence: 0.6621944622832225)
+Issues: Moderate Attendance Concern, Severe Performance Decline, Poor Study Habits, Poor Continuous Assessment Performance
+
+Recommendations:
+  • Attendance concern (86.3%) in English-Language. Monitor daily attendance and identify barriers to regular attendance.
+  • Critical performance issue (average: 39.6%). Immediate academic intervention required. Consider diagnostic assessment.
+  • Inconsistent study patterns detected (cramming index: 0.50). Study skills intervention and time management training recommended.
+  • Performance below expectations (average: 39.6%) in English-Language. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Ifeanyi Ogundipe (ID: 2)
+Subject: English-Language
+Prediction: Failing (Confidence: 0.6793065420517729)
+Issues: Severe Performance Decline, Poor Study Habits, Poor Continuous Assessment Performance
+
+Recommendations:
+  • Critical performance issue (average: 39.6%). Immediate academic intervention required. Consider diagnostic assessment.
+  • Inconsistent study patterns detected (cramming index: 0.50). Study skills intervention and time management training recommended.
+  • Performance below expectations (average: 39.6%) in English-Language. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Ifeanyi Ogundipe (ID: 2)
+Subject: Civic Education
+Prediction: At-Risk (Confidence: 0.5014081813326949)
+Issues: Severe Performance Decline, Poor Study Habits, Poor Continuous Assessment Performance
+
+Recommendations:
+  • Critical performance issue (average: 37.6%). Immediate academic intervention required. Consider diagnostic assessment.
+  • Inconsistent study patterns detected (cramming index: 0.37). Study skills intervention and time management training recommended.
+  • Performance below expectations (average: 37.6%) in Civic Education. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Ifeanyi Ogundipe (ID: 2)
+Subject: Civic Education
+Prediction: At-Risk (Confidence: 0.497772278324774)
+Issues: Critical Attendance, Severe Performance Decline, Poor Study Habits, Poor Continuous Assessment Performance
+
+Recommendations:
+  • URGENT: Attendance is critically low (69.6%). Immediate parent conference required. Consider attendance intervention plan.
+  • Critical performance issue (average: 37.6%). Immediate academic intervention required. Consider diagnostic assessment.
+  • Inconsistent study patterns detected (cramming index: 0.37). Study skills intervention and time management training recommended.
+  • Performance below expectations (average: 37.6%) in Civic Education. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Ifeanyi Ogundipe (ID: 2)
+Subject: Civic Education
+Prediction: At-Risk (Confidence: 0.49405898974027207)
+Issues: Severe Performance Decline, Poor Study Habits, Poor Continuous Assessment Performance
+
+Recommendations:
+  • Critical performance issue (average: 37.6%). Immediate academic intervention required. Consider diagnostic assessment.
+  • Inconsistent study patterns detected (cramming index: 0.37). Study skills intervention and time management training recommended.
+  • Performance below expectations (average: 37.6%) in Civic Education. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Ifeanyi Ogundipe (ID: 2)
+Subject: Civic Education
+Prediction: At-Risk (Confidence: 0.4922653433479847)
+Issues: Severe Performance Decline, Poor Study Habits, Poor Continuous Assessment Performance
+
+Recommendations:
+  • Critical performance issue (average: 37.6%). Immediate academic intervention required. Consider diagnostic assessment.
+  • Inconsistent study patterns detected (cramming index: 0.37). Study skills intervention and time management training recommended.
+  • Performance below expectations (average: 37.6%) in Civic Education. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Ifeanyi Ogundipe (ID: 2)
+Subject: Civic Education
+Prediction: At-Risk (Confidence: 0.5042334180269147)
+Issues: Moderate Attendance Concern, Severe Performance Decline, Poor Study Habits, Poor Continuous Assessment Performance
+
+Recommendations:
+  • Attendance concern (86.3%) in Civic Education. Monitor daily attendance and identify barriers to regular attendance.
+  • Critical performance issue (average: 37.6%). Immediate academic intervention required. Consider diagnostic assessment.
+  • Inconsistent study patterns detected (cramming index: 0.37). Study skills intervention and time management training recommended.
+  • Performance below expectations (average: 37.6%) in Civic Education. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Ifeanyi Ogundipe (ID: 2)
+Subject: Civic Education
+Prediction: At-Risk (Confidence: 0.48557345404413965)
+Issues: Severe Performance Decline, Poor Study Habits, Poor Continuous Assessment Performance
+
+Recommendations:
+  • Critical performance issue (average: 37.6%). Immediate academic intervention required. Consider diagnostic assessment.
+  • Inconsistent study patterns detected (cramming index: 0.37). Study skills intervention and time management training recommended.
+  • Performance below expectations (average: 37.6%) in Civic Education. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Ifeanyi Ogundipe (ID: 2)
+Subject: Book Keeping
+Prediction: At-Risk (Confidence: 0.5402343382199715)
+Issues: Critical Attendance, Poor Performance, Poor Continuous Assessment Performance
+
+Recommendations:
+  • URGENT: Attendance is critically low (69.6%). Immediate parent conference required. Consider attendance intervention plan.
+  • Performance below expectations (average: 43.8%) in Book Keeping. Targeted skill-building and additional support needed.
+  • Performance below expectations (average: 43.8%) in Book Keeping. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Ifeanyi Ogundipe (ID: 2)
+Subject: Book Keeping
+Prediction: At-Risk (Confidence: 0.5439132708749179)
+Issues: Moderate Attendance Concern, Poor Performance, Poor Continuous Assessment Performance
+
+Recommendations:
+  • Attendance concern (86.3%) in Book Keeping. Monitor daily attendance and identify barriers to regular attendance.
+  • Performance below expectations (average: 43.8%) in Book Keeping. Targeted skill-building and additional support needed.
+  • Performance below expectations (average: 43.8%) in Book Keeping. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Ifeanyi Ogundipe (ID: 2)
+Subject: Chemistry
+Prediction: At-Risk (Confidence: 0.6976900930359073)
+Issues: Critical Attendance, Poor Performance, Poor Continuous Assessment Performance
+
+Recommendations:
+  • URGENT: Attendance is critically low (69.6%). Immediate parent conference required. Consider attendance intervention plan.
+  • Performance below expectations (average: 44.4%) in Chemistry. Targeted skill-building and additional support needed.
+  • Performance below expectations (average: 44.4%) in Chemistry. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Ifeanyi Ogundipe (ID: 2)
+Subject: Chemistry
+Prediction: At-Risk (Confidence: 0.713402323030237)
+Issues: Moderate Attendance Concern, Poor Performance, Poor Continuous Assessment Performance
+
+Recommendations:
+  • Attendance concern (86.3%) in Chemistry. Monitor daily attendance and identify barriers to regular attendance.
+  • Performance below expectations (average: 44.4%) in Chemistry. Targeted skill-building and additional support needed.
+  • Performance below expectations (average: 44.4%) in Chemistry. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Ifeanyi Ogundipe (ID: 2)
+Subject: Physics
+Prediction: At-Risk (Confidence: 0.9223514521787219)
+Issues: Poor Performance, Severe Study Habit Issues, Poor Continuous Assessment Performance, High Confidence Negative Prediction
+
+Recommendations:
+  • Performance below expectations (average: 42.2%) in Physics. Targeted skill-building and additional support needed.
+  • Inconsistent study patterns detected (cramming index: 0.55). Study skills intervention and time management training recommended.
+  • Performance below expectations (average: 42.2%) in Physics. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Ifeanyi Ogundipe (ID: 2)
+Subject: Physics
+Prediction: At-Risk (Confidence: 0.9242714645135682)
+Issues: Critical Attendance, Poor Performance, Severe Study Habit Issues, Poor Continuous Assessment Performance, High Confidence Negative Prediction
+
+Recommendations:
+  • URGENT: Attendance is critically low (69.6%). Immediate parent conference required. Consider attendance intervention plan.
+  • Performance below expectations (average: 42.2%) in Physics. Targeted skill-building and additional support needed.
+  • Inconsistent study patterns detected (cramming index: 0.55). Study skills intervention and time management training recommended.
+  • Performance below expectations (average: 42.2%) in Physics. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Ifeanyi Ogundipe (ID: 2)
+Subject: Physics
+Prediction: At-Risk (Confidence: 0.921481257819148)
+Issues: Poor Performance, Severe Study Habit Issues, Poor Continuous Assessment Performance, High Confidence Negative Prediction
+
+Recommendations:
+  • Performance below expectations (average: 42.2%) in Physics. Targeted skill-building and additional support needed.
+  • Inconsistent study patterns detected (cramming index: 0.55). Study skills intervention and time management training recommended.
+  • Performance below expectations (average: 42.2%) in Physics. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Ifeanyi Ogundipe (ID: 2)
+Subject: Physics
+Prediction: At-Risk (Confidence: 0.9194018778517337)
+Issues: Poor Performance, Severe Study Habit Issues, Poor Continuous Assessment Performance, High Confidence Negative Prediction
+
+Recommendations:
+  • Performance below expectations (average: 42.2%) in Physics. Targeted skill-building and additional support needed.
+  • Inconsistent study patterns detected (cramming index: 0.55). Study skills intervention and time management training recommended.
+  • Performance below expectations (average: 42.2%) in Physics. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Ifeanyi Ogundipe (ID: 2)
+Subject: Physics
+Prediction: At-Risk (Confidence: 0.9100915963662484)
+Issues: Moderate Attendance Concern, Poor Performance, Severe Study Habit Issues, Poor Continuous Assessment Performance, High Confidence Negative Prediction
+
+Recommendations:
+  • Attendance concern (86.3%) in Physics. Monitor daily attendance and identify barriers to regular attendance.
+  • Performance below expectations (average: 42.2%) in Physics. Targeted skill-building and additional support needed.
+  • Inconsistent study patterns detected (cramming index: 0.55). Study skills intervention and time management training recommended.
+  • Performance below expectations (average: 42.2%) in Physics. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Ifeanyi Ogundipe (ID: 2)
+Subject: Physics
+Prediction: At-Risk (Confidence: 0.9190980190378599)
+Issues: Poor Performance, Severe Study Habit Issues, Poor Continuous Assessment Performance, High Confidence Negative Prediction
+
+Recommendations:
+  • Performance below expectations (average: 42.2%) in Physics. Targeted skill-building and additional support needed.
+  • Inconsistent study patterns detected (cramming index: 0.55). Study skills intervention and time management training recommended.
+  • Performance below expectations (average: 42.2%) in Physics. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Ifeanyi Ogundipe (ID: 2)
+Subject: Biology
+Prediction: At-Risk (Confidence: 0.8005403996123297)
+Issues: Poor Performance, Severe Study Habit Issues, Poor Continuous Assessment Performance
+
+Recommendations:
+  • Performance below expectations (average: 47.2%) in Biology. Targeted skill-building and additional support needed.
+  • Inconsistent study patterns detected (cramming index: 0.62). Study skills intervention and time management training recommended.
+  • Performance below expectations (average: 47.2%) in Biology. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Ifeanyi Ogundipe (ID: 2)
+Subject: Biology
+Prediction: At-Risk (Confidence: 0.8042898597898154)
+Issues: Critical Attendance, Poor Performance, Severe Study Habit Issues, Poor Continuous Assessment Performance
+
+Recommendations:
+  • URGENT: Attendance is critically low (69.6%). Immediate parent conference required. Consider attendance intervention plan.
+  • Performance below expectations (average: 47.2%) in Biology. Targeted skill-building and additional support needed.
+  • Inconsistent study patterns detected (cramming index: 0.62). Study skills intervention and time management training recommended.
+  • Performance below expectations (average: 47.2%) in Biology. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Ifeanyi Ogundipe (ID: 2)
+Subject: Biology
+Prediction: At-Risk (Confidence: 0.8147063699006207)
+Issues: Poor Performance, Severe Study Habit Issues, Poor Continuous Assessment Performance
+
+Recommendations:
+  • Performance below expectations (average: 47.2%) in Biology. Targeted skill-building and additional support needed.
+  • Inconsistent study patterns detected (cramming index: 0.62). Study skills intervention and time management training recommended.
+  • Performance below expectations (average: 47.2%) in Biology. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Ifeanyi Ogundipe (ID: 2)
+Subject: Biology
+Prediction: At-Risk (Confidence: 0.8100354270101567)
+Issues: Poor Performance, Severe Study Habit Issues, Poor Continuous Assessment Performance
+
+Recommendations:
+  • Performance below expectations (average: 47.2%) in Biology. Targeted skill-building and additional support needed.
+  • Inconsistent study patterns detected (cramming index: 0.62). Study skills intervention and time management training recommended.
+  • Performance below expectations (average: 47.2%) in Biology. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Ifeanyi Ogundipe (ID: 2)
+Subject: Biology
+Prediction: At-Risk (Confidence: 0.8009800679763464)
+Issues: Moderate Attendance Concern, Poor Performance, Severe Study Habit Issues, Poor Continuous Assessment Performance
+
+Recommendations:
+  • Attendance concern (86.3%) in Biology. Monitor daily attendance and identify barriers to regular attendance.
+  • Performance below expectations (average: 47.2%) in Biology. Targeted skill-building and additional support needed.
+  • Inconsistent study patterns detected (cramming index: 0.62). Study skills intervention and time management training recommended.
+  • Performance below expectations (average: 47.2%) in Biology. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Ifeanyi Ogundipe (ID: 2)
+Subject: Biology
+Prediction: At-Risk (Confidence: 0.8089552282267349)
+Issues: Poor Performance, Severe Study Habit Issues, Poor Continuous Assessment Performance
+
+Recommendations:
+  • Performance below expectations (average: 47.2%) in Biology. Targeted skill-building and additional support needed.
+  • Inconsistent study patterns detected (cramming index: 0.62). Study skills intervention and time management training recommended.
+  • Performance below expectations (average: 47.2%) in Biology. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Ifeanyi Ogundipe (ID: 2)
+Subject: Economics
+Prediction: At-Risk (Confidence: 0.6076681903296972)
+Issues: Poor Performance, Severe Study Habit Issues, Poor Continuous Assessment Performance
+
+Recommendations:
+  • Performance below expectations (average: 44.2%) in Economics. Targeted skill-building and additional support needed.
+  • Inconsistent study patterns detected (cramming index: 0.67). Study skills intervention and time management training recommended.
+  • Performance below expectations (average: 44.2%) in Economics. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Ifeanyi Ogundipe (ID: 2)
+Subject: Economics
+Prediction: At-Risk (Confidence: 0.6016118697877337)
+Issues: Critical Attendance, Poor Performance, Severe Study Habit Issues, Poor Continuous Assessment Performance
+
+Recommendations:
+  • URGENT: Attendance is critically low (69.6%). Immediate parent conference required. Consider attendance intervention plan.
+  • Performance below expectations (average: 44.2%) in Economics. Targeted skill-building and additional support needed.
+  • Inconsistent study patterns detected (cramming index: 0.67). Study skills intervention and time management training recommended.
+  • Performance below expectations (average: 44.2%) in Economics. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Ifeanyi Ogundipe (ID: 2)
+Subject: Economics
+Prediction: At-Risk (Confidence: 0.6272836054844064)
+Issues: Poor Performance, Severe Study Habit Issues, Poor Continuous Assessment Performance
+
+Recommendations:
+  • Performance below expectations (average: 44.2%) in Economics. Targeted skill-building and additional support needed.
+  • Inconsistent study patterns detected (cramming index: 0.67). Study skills intervention and time management training recommended.
+  • Performance below expectations (average: 44.2%) in Economics. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Ifeanyi Ogundipe (ID: 2)
+Subject: Economics
+Prediction: At-Risk (Confidence: 0.620094778812174)
+Issues: Poor Performance, Severe Study Habit Issues, Poor Continuous Assessment Performance
+
+Recommendations:
+  • Performance below expectations (average: 44.2%) in Economics. Targeted skill-building and additional support needed.
+  • Inconsistent study patterns detected (cramming index: 0.67). Study skills intervention and time management training recommended.
+  • Performance below expectations (average: 44.2%) in Economics. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Ifeanyi Ogundipe (ID: 2)
+Subject: Economics
+Prediction: At-Risk (Confidence: 0.6073447931602074)
+Issues: Moderate Attendance Concern, Poor Performance, Severe Study Habit Issues, Poor Continuous Assessment Performance
+
+Recommendations:
+  • Attendance concern (86.3%) in Economics. Monitor daily attendance and identify barriers to regular attendance.
+  • Performance below expectations (average: 44.2%) in Economics. Targeted skill-building and additional support needed.
+  • Inconsistent study patterns detected (cramming index: 0.67). Study skills intervention and time management training recommended.
+  • Performance below expectations (average: 44.2%) in Economics. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Ifeanyi Ogundipe (ID: 2)
+Subject: Economics
+Prediction: At-Risk (Confidence: 0.6222590932701122)
+Issues: Poor Performance, Severe Study Habit Issues, Poor Continuous Assessment Performance
+
+Recommendations:
+  • Performance below expectations (average: 44.2%) in Economics. Targeted skill-building and additional support needed.
+  • Inconsistent study patterns detected (cramming index: 0.67). Study skills intervention and time management training recommended.
+  • Performance below expectations (average: 44.2%) in Economics. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Ifeanyi Ogundipe (ID: 2)
+Subject: Metal Work
+Prediction: Failing (Confidence: 0.9946606601813495)
+Issues: Severe Performance Decline, Poor Continuous Assessment Performance, High Confidence Negative Prediction
+
+Recommendations:
+  • Critical performance issue (average: 7.4%). Immediate academic intervention required. Consider diagnostic assessment.
+  • Performance below expectations (average: 7.4%) in Metal Work. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Ifeanyi Ogundipe (ID: 2)
+Subject: Metal Work
+Prediction: Failing (Confidence: 0.9944807005032814)
+Issues: Critical Attendance, Severe Performance Decline, Poor Continuous Assessment Performance, High Confidence Negative Prediction
+
+Recommendations:
+  • URGENT: Attendance is critically low (69.6%). Immediate parent conference required. Consider attendance intervention plan.
+  • Critical performance issue (average: 7.4%). Immediate academic intervention required. Consider diagnostic assessment.
+  • Performance below expectations (average: 7.4%) in Metal Work. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Ifeanyi Ogundipe (ID: 2)
+Subject: Metal Work
+Prediction: Failing (Confidence: 0.9945587896502013)
+Issues: Severe Performance Decline, Poor Continuous Assessment Performance, High Confidence Negative Prediction
+
+Recommendations:
+  • Critical performance issue (average: 7.4%). Immediate academic intervention required. Consider diagnostic assessment.
+  • Performance below expectations (average: 7.4%) in Metal Work. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Ifeanyi Ogundipe (ID: 2)
+Subject: Metal Work
+Prediction: Failing (Confidence: 0.9946501060486578)
+Issues: Severe Performance Decline, Poor Continuous Assessment Performance, High Confidence Negative Prediction
+
+Recommendations:
+  • Critical performance issue (average: 7.4%). Immediate academic intervention required. Consider diagnostic assessment.
+  • Performance below expectations (average: 7.4%) in Metal Work. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Ifeanyi Ogundipe (ID: 2)
+Subject: Metal Work
+Prediction: Failing (Confidence: 0.9946212360360388)
+Issues: Moderate Attendance Concern, Severe Performance Decline, Poor Continuous Assessment Performance, High Confidence Negative Prediction
+
+Recommendations:
+  • Attendance concern (86.3%) in Metal Work. Monitor daily attendance and identify barriers to regular attendance.
+  • Critical performance issue (average: 7.4%). Immediate academic intervention required. Consider diagnostic assessment.
+  • Performance below expectations (average: 7.4%) in Metal Work. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Ifeanyi Ogundipe (ID: 2)
+Subject: Metal Work
+Prediction: Failing (Confidence: 0.9944115680291858)
+Issues: Severe Performance Decline, Poor Continuous Assessment Performance, High Confidence Negative Prediction
+
+Recommendations:
+  • Critical performance issue (average: 7.4%). Immediate academic intervention required. Consider diagnostic assessment.
+  • Performance below expectations (average: 7.4%) in Metal Work. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Ifeanyi Ogundipe (ID: 2)
+Subject: Computer Science
+Prediction: At-Risk (Confidence: 0.5001938917188131)
+Issues: Critical Attendance, Poor Performance, Poor Continuous Assessment Performance
+
+Recommendations:
+  • URGENT: Attendance is critically low (69.6%). Immediate parent conference required. Consider attendance intervention plan.
+  • Performance below expectations (average: 44.4%) in Computer Science. Targeted skill-building and additional support needed.
+  • Performance below expectations (average: 44.4%) in Computer Science. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Ifeanyi Ogundipe (ID: 2)
+Subject: Computer Science
+Prediction: At-Risk (Confidence: 0.5037044958305111)
+Issues: Moderate Attendance Concern, Poor Performance, Poor Continuous Assessment Performance
+
+Recommendations:
+  • Attendance concern (86.3%) in Computer Science. Monitor daily attendance and identify barriers to regular attendance.
+  • Performance below expectations (average: 44.4%) in Computer Science. Targeted skill-building and additional support needed.
+  • Performance below expectations (average: 44.4%) in Computer Science. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+
+MEDIUM PRIORITY INTERVENTIONS
+-----------------------------
+
+Student: Ifeanyi Ogundipe (ID: 2)
+Subject: Book Keeping
+Prediction: At-Risk (Confidence: 0.5435504646999864)
+Issues: Poor Performance, Poor Continuous Assessment Performance
+
+Recommendations:
+  • Performance below expectations (average: 43.8%) in Book Keeping. Targeted skill-building and additional support needed.
+  • Performance below expectations (average: 43.8%) in Book Keeping. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Action Deadline: 2025-08-24
+  • First Review: 2025-08-31
+  • Progress Check: 2025-09-14
+  • Major Review: 2025-10-12
+
+------------------------------------------------------------
+
+Student: Ifeanyi Ogundipe (ID: 2)
+Subject: Book Keeping
+Prediction: At-Risk (Confidence: 0.5513518605224086)
+Issues: Poor Performance, Poor Continuous Assessment Performance
+
+Recommendations:
+  • Performance below expectations (average: 43.8%) in Book Keeping. Targeted skill-building and additional support needed.
+  • Performance below expectations (average: 43.8%) in Book Keeping. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Action Deadline: 2025-08-24
+  • First Review: 2025-08-31
+  • Progress Check: 2025-09-14
+  • Major Review: 2025-10-12
+
+------------------------------------------------------------
+
+Student: Ifeanyi Ogundipe (ID: 2)
+Subject: Book Keeping
+Prediction: At-Risk (Confidence: 0.5433108552057612)
+Issues: Poor Performance, Poor Continuous Assessment Performance
+
+Recommendations:
+  • Performance below expectations (average: 43.8%) in Book Keeping. Targeted skill-building and additional support needed.
+  • Performance below expectations (average: 43.8%) in Book Keeping. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Action Deadline: 2025-08-24
+  • First Review: 2025-08-31
+  • Progress Check: 2025-09-14
+  • Major Review: 2025-10-12
+
+------------------------------------------------------------
+
+Student: Ifeanyi Ogundipe (ID: 2)
+Subject: Book Keeping
+Prediction: At-Risk (Confidence: 0.5728831893460408)
+Issues: Poor Performance, Poor Continuous Assessment Performance
+
+Recommendations:
+  • Performance below expectations (average: 43.8%) in Book Keeping. Targeted skill-building and additional support needed.
+  • Performance below expectations (average: 43.8%) in Book Keeping. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Action Deadline: 2025-08-24
+  • First Review: 2025-08-31
+  • Progress Check: 2025-09-14
+  • Major Review: 2025-10-12
+
+------------------------------------------------------------
+
+Student: Ifeanyi Ogundipe (ID: 2)
+Subject: Chemistry
+Prediction: At-Risk (Confidence: 0.7154174776532711)
+Issues: Poor Performance, Poor Continuous Assessment Performance
+
+Recommendations:
+  • Performance below expectations (average: 44.4%) in Chemistry. Targeted skill-building and additional support needed.
+  • Performance below expectations (average: 44.4%) in Chemistry. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Action Deadline: 2025-08-24
+  • First Review: 2025-08-31
+  • Progress Check: 2025-09-14
+  • Major Review: 2025-10-12
+
+------------------------------------------------------------
+
+Student: Ifeanyi Ogundipe (ID: 2)
+Subject: Chemistry
+Prediction: At-Risk (Confidence: 0.7137601635820505)
+Issues: Poor Performance, Poor Continuous Assessment Performance
+
+Recommendations:
+  • Performance below expectations (average: 44.4%) in Chemistry. Targeted skill-building and additional support needed.
+  • Performance below expectations (average: 44.4%) in Chemistry. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Action Deadline: 2025-08-24
+  • First Review: 2025-08-31
+  • Progress Check: 2025-09-14
+  • Major Review: 2025-10-12
+
+------------------------------------------------------------
+
+Student: Ifeanyi Ogundipe (ID: 2)
+Subject: Chemistry
+Prediction: At-Risk (Confidence: 0.706992216039523)
+Issues: Poor Performance, Poor Continuous Assessment Performance
+
+Recommendations:
+  • Performance below expectations (average: 44.4%) in Chemistry. Targeted skill-building and additional support needed.
+  • Performance below expectations (average: 44.4%) in Chemistry. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Action Deadline: 2025-08-24
+  • First Review: 2025-08-31
+  • Progress Check: 2025-09-14
+  • Major Review: 2025-10-12
+
+------------------------------------------------------------
+
+Student: Ifeanyi Ogundipe (ID: 2)
+Subject: Chemistry
+Prediction: At-Risk (Confidence: 0.7080008545780571)
+Issues: Poor Performance, Poor Continuous Assessment Performance
+
+Recommendations:
+  • Performance below expectations (average: 44.4%) in Chemistry. Targeted skill-building and additional support needed.
+  • Performance below expectations (average: 44.4%) in Chemistry. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Action Deadline: 2025-08-24
+  • First Review: 2025-08-31
+  • Progress Check: 2025-09-14
+  • Major Review: 2025-10-12
+
+------------------------------------------------------------
+
+Student: Ifeanyi Ogundipe (ID: 2)
+Subject: Computer Science
+Prediction: At-Risk (Confidence: 0.5511642322405147)
+Issues: Poor Performance, Poor Continuous Assessment Performance
+
+Recommendations:
+  • Performance below expectations (average: 44.4%) in Computer Science. Targeted skill-building and additional support needed.
+  • Performance below expectations (average: 44.4%) in Computer Science. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Action Deadline: 2025-08-24
+  • First Review: 2025-08-31
+  • Progress Check: 2025-09-14
+  • Major Review: 2025-10-12
+
+------------------------------------------------------------
+
+Student: Ifeanyi Ogundipe (ID: 2)
+Subject: Computer Science
+Prediction: At-Risk (Confidence: 0.5915093583554405)
+Issues: Poor Performance, Poor Continuous Assessment Performance
+
+Recommendations:
+  • Performance below expectations (average: 44.4%) in Computer Science. Targeted skill-building and additional support needed.
+  • Performance below expectations (average: 44.4%) in Computer Science. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Action Deadline: 2025-08-24
+  • First Review: 2025-08-31
+  • Progress Check: 2025-09-14
+  • Major Review: 2025-10-12
+
+------------------------------------------------------------
+
+Student: Ifeanyi Ogundipe (ID: 2)
+Subject: Computer Science
+Prediction: At-Risk (Confidence: 0.5407144800135976)
+Issues: Poor Performance, Poor Continuous Assessment Performance
+
+Recommendations:
+  • Performance below expectations (average: 44.4%) in Computer Science. Targeted skill-building and additional support needed.
+  • Performance below expectations (average: 44.4%) in Computer Science. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Action Deadline: 2025-08-24
+  • First Review: 2025-08-31
+  • Progress Check: 2025-09-14
+  • Major Review: 2025-10-12
+
+------------------------------------------------------------
+
+Student: Ifeanyi Ogundipe (ID: 2)
+Subject: Computer Science
+Prediction: At-Risk (Confidence: 0.5580810251879936)
+Issues: Poor Performance, Poor Continuous Assessment Performance
+
+Recommendations:
+  • Performance below expectations (average: 44.4%) in Computer Science. Targeted skill-building and additional support needed.
+  • Performance below expectations (average: 44.4%) in Computer Science. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Action Deadline: 2025-08-24
+  • First Review: 2025-08-31
+  • Progress Check: 2025-09-14
+  • Major Review: 2025-10-12
+
+------------------------------------------------------------

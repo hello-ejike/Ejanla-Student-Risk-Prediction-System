@@ -1,0 +1,358 @@
+================================================================================
+STUDENT INTERVENTION RECOMMENDATIONS REPORT
+Generated: 2025-08-17 15:46:32
+================================================================================
+
+
+HIGH PRIORITY INTERVENTIONS
+---------------------------
+
+Student: Yusuf Babatunde (ID: 16)
+Subject: Mathematics
+Prediction: Failing (Confidence: 0.4081795606075657)
+Issues: Critical Attendance, Poor Performance, Poor Study Habits, Poor Continuous Assessment Performance
+
+Recommendations:
+  • URGENT: Attendance is critically low (51.9%). Immediate parent conference required. Consider attendance intervention plan.
+  • Performance below expectations (average: 50.4%) in Mathematics. Targeted skill-building and additional support needed.
+  • Inconsistent study patterns detected (cramming index: 0.42). Study skills intervention and time management training recommended.
+  • Performance below expectations (average: 50.4%) in Mathematics. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Math builds on previous concepts - missing classes creates knowledge gaps. Arrange catch-up sessions for missed topics. Focus on fundamental concepts using visual aids and step-by-step problem solving. Consider using math manipulatives and graphical representations. Establish daily problem-solving practice (15-20 minutes) rather than intensive study sessions. Use spaced repetition for formulas.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Yusuf Babatunde (ID: 16)
+Subject: English-Language
+Prediction: Failing (Confidence: 0.9958191844011962)
+Issues: Critical Attendance, Severe Performance Decline, Poor Continuous Assessment Performance, High Confidence Negative Prediction
+
+Recommendations:
+  • URGENT: Attendance is critically low (51.9%). Immediate parent conference required. Consider attendance intervention plan.
+  • Critical performance issue (average: 14.6%). Immediate academic intervention required. Consider diagnostic assessment.
+  • Performance below expectations (average: 14.6%) in English-Language. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Yusuf Babatunde (ID: 16)
+Subject: Social Studies
+Prediction: Failing (Confidence: 0.5175051607109596)
+Issues: Critical Attendance, Poor Performance, Poor Study Habits, Poor Continuous Assessment Performance
+
+Recommendations:
+  • URGENT: Attendance is critically low (51.9%). Immediate parent conference required. Consider attendance intervention plan.
+  • Performance below expectations (average: 46.8%) in Social Studies. Targeted skill-building and additional support needed.
+  • Inconsistent study patterns detected (cramming index: 0.44). Study skills intervention and time management training recommended.
+  • Performance below expectations (average: 46.8%) in Social Studies. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Class discussions and group work are essential. Provide notes and arrange peer study sessions. Use multimedia resources, timelines, and current events connections. Encourage discussion and debate. Focus on understanding cause-and-effect relationships rather than memorizing dates and facts.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Yusuf Babatunde (ID: 16)
+Subject: Home Economics
+Prediction: At-Risk (Confidence: 0.5247648021198926)
+Issues: Critical Attendance, Poor Performance, Poor Study Habits, Poor Continuous Assessment Performance
+
+Recommendations:
+  • URGENT: Attendance is critically low (51.9%). Immediate parent conference required. Consider attendance intervention plan.
+  • Performance below expectations (average: 49.8%) in Home Economics. Targeted skill-building and additional support needed.
+  • Inconsistent study patterns detected (cramming index: 0.47). Study skills intervention and time management training recommended.
+  • Performance below expectations (average: 49.8%) in Home Economics. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Yusuf Babatunde (ID: 16)
+Subject: Business Studies
+Prediction: At-Risk (Confidence: 0.7542594403463696)
+Issues: Critical Attendance, Poor Performance, Poor Study Habits, Poor Continuous Assessment Performance
+
+Recommendations:
+  • URGENT: Attendance is critically low (51.9%). Immediate parent conference required. Consider attendance intervention plan.
+  • Performance below expectations (average: 49.4%) in Business Studies. Targeted skill-building and additional support needed.
+  • Inconsistent study patterns detected (cramming index: 0.49). Study skills intervention and time management training recommended.
+  • Performance below expectations (average: 49.4%) in Business Studies. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Yusuf Babatunde (ID: 16)
+Subject: Civic Education
+Prediction: Failing (Confidence: 0.8519780210430907)
+Issues: Critical Attendance, Severe Performance Decline, Severe Study Habit Issues, Poor Continuous Assessment Performance
+
+Recommendations:
+  • URGENT: Attendance is critically low (51.9%). Immediate parent conference required. Consider attendance intervention plan.
+  • Critical performance issue (average: 39.8%). Immediate academic intervention required. Consider diagnostic assessment.
+  • Inconsistent study patterns detected (cramming index: 0.61). Study skills intervention and time management training recommended.
+  • Performance below expectations (average: 39.8%) in Civic Education. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Yusuf Babatunde (ID: 16)
+Subject: French
+Prediction: Failing (Confidence: 0.6832122108705385)
+Issues: Critical Attendance, Severe Performance Decline, Poor Study Habits, Poor Continuous Assessment Performance
+
+Recommendations:
+  • URGENT: Attendance is critically low (51.9%). Immediate parent conference required. Consider attendance intervention plan.
+  • Critical performance issue (average: 31.6%). Immediate academic intervention required. Consider diagnostic assessment.
+  • Inconsistent study patterns detected (cramming index: 0.45). Study skills intervention and time management training recommended.
+  • Performance below expectations (average: 31.6%) in French. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Yusuf Babatunde (ID: 16)
+Subject: Basic Technology
+Prediction: Failing (Confidence: 0.9054126189562474)
+Issues: Critical Attendance, Severe Performance Decline, Poor Study Habits, Poor Continuous Assessment Performance, High Confidence Negative Prediction
+
+Recommendations:
+  • URGENT: Attendance is critically low (51.9%). Immediate parent conference required. Consider attendance intervention plan.
+  • Critical performance issue (average: 33.0%). Immediate academic intervention required. Consider diagnostic assessment.
+  • Inconsistent study patterns detected (cramming index: 0.50). Study skills intervention and time management training recommended.
+  • Performance below expectations (average: 33.0%) in Basic Technology. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Yusuf Babatunde (ID: 16)
+Subject: Music
+Prediction: Failing (Confidence: 0.9962726499980521)
+Issues: Critical Attendance, Severe Performance Decline, Poor Continuous Assessment Performance, High Confidence Negative Prediction
+
+Recommendations:
+  • URGENT: Attendance is critically low (51.9%). Immediate parent conference required. Consider attendance intervention plan.
+  • Critical performance issue (average: 33.8%). Immediate academic intervention required. Consider diagnostic assessment.
+  • Performance below expectations (average: 33.8%) in Music. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Yusuf Babatunde (ID: 16)
+Subject: Basic Science
+Prediction: Failing (Confidence: 0.9508905243999196)
+Issues: Critical Attendance, Severe Performance Decline, Severe Study Habit Issues, Poor Continuous Assessment Performance, High Confidence Negative Prediction
+
+Recommendations:
+  • URGENT: Attendance is critically low (51.9%). Immediate parent conference required. Consider attendance intervention plan.
+  • Critical performance issue (average: 28.2%). Immediate academic intervention required. Consider diagnostic assessment.
+  • Inconsistent study patterns detected (cramming index: 0.87). Study skills intervention and time management training recommended.
+  • Performance below expectations (average: 28.2%) in Basic Science. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Yusuf Babatunde (ID: 16)
+Subject: Nigerian Language
+Prediction: Failing (Confidence: 0.8163139714039712)
+Issues: Critical Attendance, Severe Performance Decline, Severe Study Habit Issues, Poor Continuous Assessment Performance
+
+Recommendations:
+  • URGENT: Attendance is critically low (51.9%). Immediate parent conference required. Consider attendance intervention plan.
+  • Critical performance issue (average: 24.6%). Immediate academic intervention required. Consider diagnostic assessment.
+  • Inconsistent study patterns detected (cramming index: 0.72). Study skills intervention and time management training recommended.
+  • Performance below expectations (average: 24.6%) in Nigerian Language. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Yusuf Babatunde (ID: 16)
+Subject: Physical Education
+Prediction: Failing (Confidence: 0.9962937533678686)
+Issues: Critical Attendance, Severe Performance Decline, Poor Continuous Assessment Performance, High Confidence Negative Prediction
+
+Recommendations:
+  • URGENT: Attendance is critically low (51.9%). Immediate parent conference required. Consider attendance intervention plan.
+  • Critical performance issue (average: 34.2%). Immediate academic intervention required. Consider diagnostic assessment.
+  • Performance below expectations (average: 34.2%) in Physical Education. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Yusuf Babatunde (ID: 16)
+Subject: Christian Religious Studies
+Prediction: Failing (Confidence: 0.7752277196399777)
+Issues: Critical Attendance, Severe Performance Decline, Severe Study Habit Issues, Poor Continuous Assessment Performance
+
+Recommendations:
+  • URGENT: Attendance is critically low (51.9%). Immediate parent conference required. Consider attendance intervention plan.
+  • Critical performance issue (average: 30.4%). Immediate academic intervention required. Consider diagnostic assessment.
+  • Inconsistent study patterns detected (cramming index: 0.74). Study skills intervention and time management training recommended.
+  • Performance below expectations (average: 30.4%) in Christian Religious Studies. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Yusuf Babatunde (ID: 16)
+Subject: Creative and Cultural Arts
+Prediction: Failing (Confidence: 0.9877528218533868)
+Issues: Critical Attendance, Severe Performance Decline, Severe Study Habit Issues, Poor Continuous Assessment Performance, High Confidence Negative Prediction
+
+Recommendations:
+  • URGENT: Attendance is critically low (51.9%). Immediate parent conference required. Consider attendance intervention plan.
+  • Critical performance issue (average: 26.4%). Immediate academic intervention required. Consider diagnostic assessment.
+  • Inconsistent study patterns detected (cramming index: 1.00). Study skills intervention and time management training recommended.
+  • Performance below expectations (average: 26.4%) in Creative and Cultural Arts. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Yusuf Babatunde (ID: 16)
+Subject: Agricultural Science
+Prediction: Failing (Confidence: 0.6259958046497568)
+Issues: Critical Attendance, Severe Performance Decline, Poor Continuous Assessment Performance
+
+Recommendations:
+  • URGENT: Attendance is critically low (51.9%). Immediate parent conference required. Consider attendance intervention plan.
+  • Critical performance issue (average: 27.0%). Immediate academic intervention required. Consider diagnostic assessment.
+  • Performance below expectations (average: 27.0%) in Agricultural Science. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Yusuf Babatunde (ID: 16)
+Subject: History
+Prediction: Failing (Confidence: 0.9962937533678686)
+Issues: Critical Attendance, Severe Performance Decline, Poor Continuous Assessment Performance, High Confidence Negative Prediction
+
+Recommendations:
+  • URGENT: Attendance is critically low (51.9%). Immediate parent conference required. Consider attendance intervention plan.
+  • Critical performance issue (average: 3.4%). Immediate academic intervention required. Consider diagnostic assessment.
+  • Performance below expectations (average: 3.4%) in History. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Class discussions and group work are essential. Provide notes and arrange peer study sessions. Use multimedia resources, timelines, and current events connections. Encourage discussion and debate.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+
+LOW PRIORITY / ENRICHMENT
+-------------------------
+
+Student: Yusuf Babatunde (ID: 16)
+Subject: ICT
+Prediction: Safe (Confidence: N/A)
+Issues: None - Performing Well
+
+Recommendations:
+  • Student is performing well in ICT. Encourage continued effort and consider leadership opportunities.
+
+Subject-Specific Advice: Continue current study strategies and consider helping struggling peers.
+
+Timeline:
+  • Review Date: 2025-09-14
+
+------------------------------------------------------------

@@ -1,0 +1,361 @@
+================================================================================
+STUDENT INTERVENTION RECOMMENDATIONS REPORT
+Generated: 2025-08-17 19:10:43
+================================================================================
+
+
+HIGH PRIORITY INTERVENTIONS
+---------------------------
+
+Student: Yusuf Indimi (ID: 59)
+Subject: English-Language
+Prediction: At-Risk (Confidence: 0.9333188486965398)
+Issues: Low Attendance, Poor Performance, Severe Study Habit Issues, Poor Continuous Assessment Performance, High Confidence Negative Prediction
+
+Recommendations:
+  • Attendance concern (70.5%) in English-Language. Monitor daily attendance and identify barriers to regular attendance.
+  • Performance below expectations (average: 49.6%) in English-Language. Targeted skill-building and additional support needed.
+  • Inconsistent study patterns detected (cramming index: 0.57). Study skills intervention and time management training recommended.
+  • Performance below expectations (average: 49.6%) in English-Language. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Yusuf Indimi (ID: 59)
+Subject: Social Studies
+Prediction: Failing (Confidence: 0.8800840476942523)
+Issues: Low Attendance, Severe Performance Decline, Severe Study Habit Issues, Poor Continuous Assessment Performance
+
+Recommendations:
+  • Attendance concern (70.5%) in Social Studies. Monitor daily attendance and identify barriers to regular attendance.
+  • Critical performance issue (average: 37.4%). Immediate academic intervention required. Consider diagnostic assessment.
+  • Inconsistent study patterns detected (cramming index: 0.94). Study skills intervention and time management training recommended.
+  • Performance below expectations (average: 37.4%) in Social Studies. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Class discussions and group work are essential. Provide notes and arrange peer study sessions. Use multimedia resources, timelines, and current events connections. Encourage discussion and debate. Focus on understanding cause-and-effect relationships rather than memorizing dates and facts.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Yusuf Indimi (ID: 59)
+Subject: Home Economics
+Prediction: Failing (Confidence: 0.7781897106597911)
+Issues: Low Attendance, Severe Performance Decline, Severe Study Habit Issues, Poor Continuous Assessment Performance
+
+Recommendations:
+  • Attendance concern (70.5%) in Home Economics. Monitor daily attendance and identify barriers to regular attendance.
+  • Critical performance issue (average: 27.4%). Immediate academic intervention required. Consider diagnostic assessment.
+  • Inconsistent study patterns detected (cramming index: 0.59). Study skills intervention and time management training recommended.
+  • Performance below expectations (average: 27.4%) in Home Economics. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Yusuf Indimi (ID: 59)
+Subject: Business Studies
+Prediction: Failing (Confidence: 0.48440145379785265)
+Issues: Low Attendance, Severe Performance Decline, Severe Study Habit Issues, Poor Continuous Assessment Performance
+
+Recommendations:
+  • Attendance concern (70.5%) in Business Studies. Monitor daily attendance and identify barriers to regular attendance.
+  • Critical performance issue (average: 32.6%). Immediate academic intervention required. Consider diagnostic assessment.
+  • Inconsistent study patterns detected (cramming index: 0.53). Study skills intervention and time management training recommended.
+  • Performance below expectations (average: 32.6%) in Business Studies. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Yusuf Indimi (ID: 59)
+Subject: Civic Education
+Prediction: Failing (Confidence: 0.9906170544294921)
+Issues: Low Attendance, Severe Performance Decline, Poor Continuous Assessment Performance, High Confidence Negative Prediction
+
+Recommendations:
+  • Attendance concern (70.5%) in Civic Education. Monitor daily attendance and identify barriers to regular attendance.
+  • Critical performance issue (average: 28.0%). Immediate academic intervention required. Consider diagnostic assessment.
+  • Performance below expectations (average: 28.0%) in Civic Education. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Yusuf Indimi (ID: 59)
+Subject: French
+Prediction: Failing (Confidence: 0.8459694071787681)
+Issues: Low Attendance, Severe Performance Decline, Severe Study Habit Issues, Poor Continuous Assessment Performance
+
+Recommendations:
+  • Attendance concern (70.5%) in French. Monitor daily attendance and identify barriers to regular attendance.
+  • Critical performance issue (average: 30.4%). Immediate academic intervention required. Consider diagnostic assessment.
+  • Inconsistent study patterns detected (cramming index: 0.85). Study skills intervention and time management training recommended.
+  • Performance below expectations (average: 30.4%) in French. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Yusuf Indimi (ID: 59)
+Subject: Basic Technology
+Prediction: Failing (Confidence: 0.871554104757863)
+Issues: Low Attendance, Severe Performance Decline, Poor Study Habits, Poor Continuous Assessment Performance
+
+Recommendations:
+  • Attendance concern (70.5%) in Basic Technology. Monitor daily attendance and identify barriers to regular attendance.
+  • Critical performance issue (average: 30.4%). Immediate academic intervention required. Consider diagnostic assessment.
+  • Inconsistent study patterns detected (cramming index: 0.33). Study skills intervention and time management training recommended.
+  • Performance below expectations (average: 30.4%) in Basic Technology. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Yusuf Indimi (ID: 59)
+Subject: Music
+Prediction: Failing (Confidence: 0.8389544000273526)
+Issues: Low Attendance, Severe Performance Decline, Severe Study Habit Issues, Poor Continuous Assessment Performance
+
+Recommendations:
+  • Attendance concern (70.5%) in Music. Monitor daily attendance and identify barriers to regular attendance.
+  • Critical performance issue (average: 33.0%). Immediate academic intervention required. Consider diagnostic assessment.
+  • Inconsistent study patterns detected (cramming index: 0.89). Study skills intervention and time management training recommended.
+  • Performance below expectations (average: 33.0%) in Music. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Yusuf Indimi (ID: 59)
+Subject: ICT
+Prediction: Failing (Confidence: 0.7618304088660525)
+Issues: Low Attendance, Severe Performance Decline, Severe Study Habit Issues, Poor Continuous Assessment Performance
+
+Recommendations:
+  • Attendance concern (70.5%) in ICT. Monitor daily attendance and identify barriers to regular attendance.
+  • Critical performance issue (average: 34.6%). Immediate academic intervention required. Consider diagnostic assessment.
+  • Inconsistent study patterns detected (cramming index: 0.86). Study skills intervention and time management training recommended.
+  • Performance below expectations (average: 34.6%) in ICT. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Yusuf Indimi (ID: 59)
+Subject: Basic Science
+Prediction: Failing (Confidence: 0.618382497325304)
+Issues: Low Attendance, Severe Performance Decline, Poor Continuous Assessment Performance
+
+Recommendations:
+  • Attendance concern (70.5%) in Basic Science. Monitor daily attendance and identify barriers to regular attendance.
+  • Critical performance issue (average: 32.8%). Immediate academic intervention required. Consider diagnostic assessment.
+  • Performance below expectations (average: 32.8%) in Basic Science. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Yusuf Indimi (ID: 59)
+Subject: Nigerian Language
+Prediction: At-Risk (Confidence: 0.4698626595629766)
+Issues: Low Attendance, Severe Performance Decline, Severe Study Habit Issues, Poor Continuous Assessment Performance
+
+Recommendations:
+  • Attendance concern (70.5%) in Nigerian Language. Monitor daily attendance and identify barriers to regular attendance.
+  • Critical performance issue (average: 29.8%). Immediate academic intervention required. Consider diagnostic assessment.
+  • Inconsistent study patterns detected (cramming index: 0.52). Study skills intervention and time management training recommended.
+  • Performance below expectations (average: 29.8%) in Nigerian Language. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Yusuf Indimi (ID: 59)
+Subject: Physical Education
+Prediction: Failing (Confidence: 0.8303372565478544)
+Issues: Low Attendance, Severe Performance Decline, Severe Study Habit Issues, Poor Continuous Assessment Performance
+
+Recommendations:
+  • Attendance concern (70.5%) in Physical Education. Monitor daily attendance and identify barriers to regular attendance.
+  • Critical performance issue (average: 32.2%). Immediate academic intervention required. Consider diagnostic assessment.
+  • Inconsistent study patterns detected (cramming index: 0.85). Study skills intervention and time management training recommended.
+  • Performance below expectations (average: 32.2%) in Physical Education. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Yusuf Indimi (ID: 59)
+Subject: Christian Religious Studies
+Prediction: At-Risk (Confidence: 0.5572926649106286)
+Issues: Low Attendance, Severe Performance Decline, Severe Study Habit Issues, Poor Continuous Assessment Performance
+
+Recommendations:
+  • Attendance concern (70.5%) in Christian Religious Studies. Monitor daily attendance and identify barriers to regular attendance.
+  • Critical performance issue (average: 26.8%). Immediate academic intervention required. Consider diagnostic assessment.
+  • Inconsistent study patterns detected (cramming index: 0.58). Study skills intervention and time management training recommended.
+  • Performance below expectations (average: 26.8%) in Christian Religious Studies. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Yusuf Indimi (ID: 59)
+Subject: Creative and Cultural Arts
+Prediction: At-Risk (Confidence: 0.380456626932312)
+Issues: Low Attendance, Severe Performance Decline, Poor Study Habits, Poor Continuous Assessment Performance
+
+Recommendations:
+  • Attendance concern (70.5%) in Creative and Cultural Arts. Monitor daily attendance and identify barriers to regular attendance.
+  • Critical performance issue (average: 24.8%). Immediate academic intervention required. Consider diagnostic assessment.
+  • Inconsistent study patterns detected (cramming index: 0.39). Study skills intervention and time management training recommended.
+  • Performance below expectations (average: 24.8%) in Creative and Cultural Arts. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Yusuf Indimi (ID: 59)
+Subject: Agricultural Science
+Prediction: Failing (Confidence: 0.45446726411206606)
+Issues: Low Attendance, Poor Performance, Poor Study Habits, Poor Continuous Assessment Performance
+
+Recommendations:
+  • Attendance concern (70.5%) in Agricultural Science. Monitor daily attendance and identify barriers to regular attendance.
+  • Performance below expectations (average: 52.0%) in Agricultural Science. Targeted skill-building and additional support needed.
+  • Inconsistent study patterns detected (cramming index: 0.42). Study skills intervention and time management training recommended.
+  • Performance below expectations (average: 52.0%) in Agricultural Science. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Implement general study skills support and regular progress monitoring.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+Student: Yusuf Indimi (ID: 59)
+Subject: History
+Prediction: Failing (Confidence: 0.3418923769082965)
+Issues: Low Attendance, Poor Performance, Poor Study Habits, Poor Continuous Assessment Performance
+
+Recommendations:
+  • Attendance concern (70.5%) in History. Monitor daily attendance and identify barriers to regular attendance.
+  • Performance below expectations (average: 45.2%) in History. Targeted skill-building and additional support needed.
+  • Inconsistent study patterns detected (cramming index: 0.45). Study skills intervention and time management training recommended.
+  • Performance below expectations (average: 45.2%) in History. Targeted skill-building and additional support needed.
+
+Subject-Specific Advice: Class discussions and group work are essential. Provide notes and arrange peer study sessions. Use multimedia resources, timelines, and current events connections. Encourage discussion and debate. Focus on understanding cause-and-effect relationships rather than memorizing dates and facts.
+
+Timeline:
+  • Immediate Action Deadline: 2025-08-19
+  • First Review: 2025-08-24
+  • Progress Check: 2025-08-31
+  • Major Review: 2025-09-14
+
+------------------------------------------------------------
+
+
+LOW PRIORITY / ENRICHMENT
+-------------------------
+
+Student: Yusuf Indimi (ID: 59)
+Subject: Mathematics
+Prediction: Safe (Confidence: N/A)
+Issues: None - Performing Well
+
+Recommendations:
+  • Student is performing well in Mathematics. Encourage continued effort and consider leadership opportunities.
+
+Subject-Specific Advice: Continue current study strategies and consider helping struggling peers.
+
+Timeline:
+  • Review Date: 2025-09-14
+
+------------------------------------------------------------
