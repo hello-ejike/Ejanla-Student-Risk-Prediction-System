@@ -9,3 +9,9 @@ __pycache__/
 *.sqlite3
 *.log
 *.env
+
+# Generated recommendation reports
+student_recommendations_*.txt
+
+# Trained model files (optional - uncomment if model should not be versioned)
+# student_risk_model.joblib
